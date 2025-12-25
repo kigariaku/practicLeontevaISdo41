@@ -1,0 +1,188 @@
+.create-posts-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #274554;
+  color: black;
+}
+
+.create-container {
+  max-width:600px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: white;
+  border-radius: 50px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.create-title {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 40px;
+  color: #2A9D8D;
+}
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-family: 'Open Sans', sans-serif;
+  color: #2A9D8D;
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 15px 20px;
+  border: 3px solid #2A9D8D;
+  border-radius: 30px;
+  background-color: white;
+  color: black;
+  outline: none;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #E76F51;
+}
+
+.upload-label {
+  display: inline-block;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  padding: 20px 40px;
+  background-color: #2A9D8D; /* Зелёный */
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+  border: none;
+}
+
+.upload-label:hover {
+  background-color: #21867a;
+}
+
+.upload-input {
+  display: none;
+}
+
+.submit-post {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  padding: 20px 40px;
+  background-color: #E76F51;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.submit-post:hover {
+  background-color: #D65A3C;
+}
+
+.upload-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #2A9D8D;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 16px;
+  text-align: center;
+}
+
+.upload-label:hover {
+  background-color: #248277;
+}
+
+.upload-input {
+  display: none;
+}
+
+.file-info {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  border-left: 4px solid #2A9D8D;
+}
+
+.file-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+@media (max-width: 1200px) {
+  .create-container {
+    max-width: 900px;
+    padding: 50px;
+  }
+}
+
+@media (max-width: 960px) {
+  .create-container {
+    max-width: 80%;
+    padding: 40px;
+  }
+  .create-title {
+    font-size: 36px;
+  }
+  .form-group label {
+    font-size: 24px;
+  }
+  .form-group input,
+  .form-group textarea {
+    font-size: 22px;
+    padding: 18px 25px;
+  }
+  .upload-label,
+  .submit-post {
+    font-size: 24px;
+    padding: 18px 35px;
+  }
+}
+
+@media (max-width: 375px) {
+  .create-container {
+    padding: 25px 15px;
+  }
+  .create-title {
+    font-size: 28px;
+  }
+  .form-group label {
+    font-size: 20px;
+  }
+  .form-group input,
+  .form-group textarea {
+    font-size: 18px;
+    padding: 12px 18px;
+  }
+  .upload-label,
+  .submit-post {
+    font-size: 20px;
+    padding: 12px 25px;
+  }
+}

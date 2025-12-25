@@ -1,0 +1,96 @@
+.banner {
+  background-image: url('https://s.poembook.ru/theme/ff/b7/e1/519b145bf5c831990bf2f20cda5b63f333f5e514.png');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.banner-content h1 {
+  font-family: 'Montserrat';
+  margin-bottom: 40px;
+  color: white;
+}
+
+.banner-subtitle {
+  font-size: 24px;
+  color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  padding: 100px 215px;
+  text-align: center;
+  background-color: #274554;
+}
+
+.content-text {
+  font-size: 20px;
+  color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1920px) {
+  .content {
+    padding: 80px 150px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .banner-content h1 {
+    font-size: 72px;
+  }
+
+  .banner-subtitle {
+    font-size: 36px;
+  }
+
+  .content {
+    padding: 60px 100px;
+  }
+
+  .content-text {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 960px) {
+  .banner {
+    height: 600px;
+  }
+
+  .banner-content h1 {
+    font-size: 35px;
+  }
+
+  .banner-subtitle {
+    font-size: 28px;
+  }
+
+  .content {
+    padding: 40px 50px;
+  }
+
+  .content-text {
+    font-size: 28px;
+  }
+}
+
+
+@media (max-width: 375px) {
+  .banner-content h1 {
+    font-size: 32px;
+  }
+
+  .banner-subtitle {
+    font-size: 20px;
+  }
+
+  .content-text {
+    font-size: 20px;
+  }
+}

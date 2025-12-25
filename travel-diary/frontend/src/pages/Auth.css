@@ -1,0 +1,143 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #274554;
+  color: black;
+}
+
+.auth-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #274554;
+}
+
+.auth-header .logo a {
+  color: white;
+  text-decoration: none;
+}
+
+.auth-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 60px  auto;
+  padding: 40px;
+  background-color: white;
+  border-radius: 50px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.auth-title {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 40px;
+  color: #2A9D8D;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.auth-form input {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  padding: 15px 20px;
+  border: 3px solid #2A9D8D;
+  border-radius: 30px;
+  background-color: white;
+  color: black;
+  outline: none;
+}
+
+.auth-form input::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.auth-form input:focus {
+  border-color: #E76F51;
+}
+
+.auth-submit {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  padding: 15px 20px;
+  background-color: #E76F51;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.auth-submit:hover {
+  background-color: #D65A3C;
+}
+
+.auth-toggle {
+  font-family: 'Roboto';
+  color: black;
+}
+
+.toggle-mode {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #2A9D8D;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-left: 10px;
+  padding: 0;
+}
+
+.toggle-mode:hover {
+  color: #E76F51;
+}
+
+@media (max-width: 1200px) {
+  .auth-container {
+    max-width: 900px;
+    padding: 50px;
+  }
+}
+
+@media (max-width: 960px) {
+  .auth-container {
+    max-width: 78%;
+    padding: 40px;
+  }
+  .auth-title {
+    font-size: 36px;
+  }
+  .auth-form input {
+    font-size: 16px;
+    padding: 18px 25px;
+  }
+  .auth-submit {
+    font-size: 21px;
+    padding: 18px 35px;
+  }
+}
+
+@media (max-width: 375px) {
+  .auth-container {
+    padding: 25px 15px;
+  }
+  .auth-title {
+    font-size: 28px;
+  }
+  .auth-form input {
+    font-size: 18px;
+  }
+  .auth-submit {
+    font-size: 20px;
+  }
+  .auth-toggle, .toggle-mode {
+    font-size: 18px;
+  }
+}

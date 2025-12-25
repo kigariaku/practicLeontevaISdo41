@@ -1,0 +1,101 @@
+.admin-page {
+  min-height: 100vh;
+  background-color: #274554;
+  color: white;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: white;
+  border-radius: 30px;
+  color: black;
+}
+
+.admin-container h1 {
+  color: #2A9D8D;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.admin-welcome {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 15px;
+}
+
+.admin-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.admin-card {
+  padding: 25px;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  border: 2px solid #e0e0e0;
+  text-align: center;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  border-color: #2A9D8D;
+}
+
+.admin-card h3 {
+  color: #2A9D8D;
+  margin-bottom: 15px;
+}
+
+.admin-btn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background-color: #2A9D8D;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.admin-btn:hover {
+  background-color: #248277;
+}
+
+.admin-btn-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background-color: #E76F51;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.admin-btn-link:hover {
+  background-color: #D65A3C;
+}
+
+.admin-note {
+  padding: 20px;
+  background-color: #fff8e1;
+  border-left: 5px solid #ffc107;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px;
+  font-size: 24px;
+  color: white;
+}
